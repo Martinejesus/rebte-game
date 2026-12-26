@@ -1,0 +1,6 @@
+{
+  "name": "Rebote",
+  "description": "Juego arcade de pelotas que rebotan y se dividen hasta tres veces al recibir disparos, con niveles contrarreloj y logros desbloqueables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
